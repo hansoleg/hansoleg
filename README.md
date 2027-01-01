@@ -21,7 +21,7 @@ MSc Quantitative Finance at BI Norwegian Business School (graduating 2027). Befo
 
 | | |
 |---|---|
-| [`treningsapp`](https://github.com/hansoleg/treningsapp) | Personal training app with an AI coach (Claude) that logs sessions through tool calls, plans the week and tracks progress. FastAPI, SQLite, vanilla JS PWA, deployed on Fly.io, in daily use |
+| [`treningsapp`](https://github.com/hansoleg/treningsapp) | Training log for climbing and strength, with an AI coach (Claude) that suggests sessions, tracks training load and adapts to the user's history. Built in Python, in daily use |
 
 ---
 
