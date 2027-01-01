@@ -17,6 +17,12 @@ MSc Quantitative Finance at BI Norwegian Business School (graduating 2027). Befo
 | [`eex-power-futures`](https://github.com/hansoleg/eex-power-futures) | Volatility modeling, cross-sectional signal design, and Black-76 option pricing on EEX German power futures (91k observations, 2006–2026) |
 | [`garch-model-gpr`](https://github.com/hansoleg/garch-model-gpr) | DCC-GARCH and Copula-GARCH analysis of gold and oil co-movement with equity indices under geopolitical risk |
 
+**Other**
+
+| | |
+|---|---|
+| [`treningsapp`](https://github.com/hansoleg/treningsapp) | Personal training app with an AI coach (Claude) that logs sessions through tool calls, plans the week and tracks progress — FastAPI, SQLite, vanilla JS PWA, deployed on Fly.io, in daily use |
+
 ---
 
 **Python · Julia · R · C# · TensorFlow · LaTeX**
